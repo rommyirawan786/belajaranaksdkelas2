@@ -40,10 +40,10 @@ function MathClockLab() {
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6">
       <div className="flex items-center justify-between gap-4 mb-5">
         <div>
-          <h4 className="font-display font-semibold text-lg text-[#142921]">
+          <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
             Praktik Membaca Jam Analog
           </h4>
-          <p className="text-sm text-[#4D665C]">
+          <p className="text-base sm:text-sm text-[#4D665C]">
             Atur jam dan menit untuk melihat posisi jarum pendek dan panjang.
           </p>
         </div>
@@ -136,7 +136,7 @@ function MathClockLab() {
 
           <div className="grid grid-cols-2 gap-3">
             <div className="space-y-2">
-              <div className="text-xs font-semibold text-[#0F6B4A]">Atur Jam (Pendek)</div>
+              <div className="text-sm sm:text-xs font-semibold text-[#0F6B4A]">Atur Jam (Pendek)</div>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
@@ -158,7 +158,7 @@ function MathClockLab() {
             </div>
 
             <div className="space-y-2">
-              <div className="text-xs font-semibold text-[#8F5E04]">Atur Menit (Panjang)</div>
+              <div className="text-sm sm:text-xs font-semibold text-[#8F5E04]">Atur Menit (Panjang)</div>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
@@ -194,7 +194,7 @@ function MathClockLab() {
                   setHour(preset.h);
                   setMinute(preset.m);
                 }}
-                className="min-h-[38px] px-3 rounded-lg bg-white border border-[#DCE6E0] hover:border-[#0F6B4A] text-xs font-medium text-[#142921] cursor-pointer"
+                className="min-h-[40px] px-3 rounded-lg bg-white border border-[#DCE6E0] hover:border-[#0F6B4A] text-sm sm:text-xs font-medium text-[#142921] cursor-pointer"
               >
                 {preset.label}
               </button>
@@ -219,10 +219,10 @@ function PlaceValueLab() {
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6 space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h4 className="font-display font-semibold text-lg text-[#142921]">
+          <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
             Susun Balok Nilai Tempat
           </h4>
-          <p className="text-sm text-[#4D665C]">
+          <p className="text-base sm:text-sm text-[#4D665C]">
             Tambah atau kurangi balok untuk membentuk bilangan 3 angka.
           </p>
         </div>
@@ -235,7 +235,7 @@ function PlaceValueLab() {
         {/* Ratusan */}
         <div className="rounded-xl bg-white border border-[#DCE6E0] p-4 flex flex-col justify-between gap-3">
           <div>
-            <div className="text-xs font-semibold text-[#8F5E04]">Ratusan ({hundreds * 100})</div>
+            <div className="text-sm sm:text-xs font-semibold text-[#8F5E04]">Ratusan ({hundreds * 100})</div>
             <div className="flex flex-wrap gap-1.5 mt-3 min-h-[48px]">
               {Array.from({ length: hundreds }).map((_, i) => (
                 <span key={i} className="w-8 h-8 rounded bg-[#F4C145] border border-[#D99B16] inline-block" />
@@ -266,7 +266,7 @@ function PlaceValueLab() {
         {/* Puluhan */}
         <div className="rounded-xl bg-white border border-[#DCE6E0] p-4 flex flex-col justify-between gap-3">
           <div>
-            <div className="text-xs font-semibold text-[#0F6B4A]">Puluhan ({tens * 10})</div>
+            <div className="text-sm sm:text-xs font-semibold text-[#0F6B4A]">Puluhan ({tens * 10})</div>
             <div className="flex flex-wrap gap-1.5 mt-3 min-h-[48px]">
               {Array.from({ length: tens }).map((_, i) => (
                 <span key={i} className="w-2.5 h-8 rounded-sm bg-[#0F6B4A] inline-block" />
@@ -297,7 +297,7 @@ function PlaceValueLab() {
         {/* Satuan */}
         <div className="rounded-xl bg-white border border-[#DCE6E0] p-4 flex flex-col justify-between gap-3">
           <div>
-            <div className="text-xs font-semibold text-[#1D5E8F]">Satuan ({ones})</div>
+            <div className="text-sm sm:text-xs font-semibold text-[#1D5E8F]">Satuan ({ones})</div>
             <div className="flex flex-wrap gap-1.5 mt-3 min-h-[48px] items-start">
               {Array.from({ length: ones }).map((_, i) => (
                 <span key={i} className="w-3.5 h-3.5 rounded-sm bg-[#1D5E8F] inline-block" />
@@ -345,10 +345,10 @@ function MultiplicationLab() {
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6 space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h4 className="font-display font-semibold text-lg text-[#142921]">
+          <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
             Visual Perkalian Kelompok
           </h4>
-          <p className="text-sm text-[#4D665C]">
+          <p className="text-base sm:text-sm text-[#4D665C]">
             Lihat bagaimana perkalian adalah penjumlahan yang berulang.
           </p>
         </div>
@@ -449,15 +449,15 @@ function WuduStepsLab() {
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6 space-y-4">
       <div className="flex items-center justify-between gap-3">
         <div>
-          <h4 className="font-display font-semibold text-lg text-[#142921]">
+          <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
             Urutan Wudu Interaktif
           </h4>
-          <p className="text-sm text-[#4D665C]">Ketuk setiap langkah setelah kamu mempraktikkannya.</p>
+          <p className="text-base sm:text-sm text-[#4D665C]">Ketuk setiap langkah setelah kamu mempraktikkannya.</p>
         </div>
         <button
           type="button"
           onClick={() => setDoneSteps([])}
-          className="min-h-[40px] px-3 rounded-lg bg-white border border-[#DCE6E0] text-xs font-medium text-[#4D665C] hover:text-[#142921] inline-flex items-center gap-1.5 cursor-pointer shrink-0"
+          className="min-h-[42px] px-3 rounded-lg bg-white border border-[#DCE6E0] text-sm sm:text-xs font-medium text-[#4D665C] hover:text-[#142921] inline-flex items-center gap-1.5 cursor-pointer shrink-0"
         >
           <RotateCcw className="w-3.5 h-3.5" />
           <span>Ulang</span>
@@ -479,21 +479,21 @@ function WuduStepsLab() {
               }`}
             >
               <span
-                className={`w-7 h-7 rounded-full shrink-0 flex items-center justify-center text-xs font-bold tabular-nums mt-0.5 ${
+                className={`w-7 h-7 rounded-full shrink-0 flex items-center justify-center text-sm sm:text-xs font-bold tabular-nums mt-0.5 ${
                   checked ? 'bg-[#0F6B4A] text-white' : 'bg-[#F0F4F2] text-[#142921]'
                 }`}
               >
                 {checked ? <Check className="w-4 h-4" /> : item.step}
               </span>
               <div>
-                <div className="font-semibold text-sm text-[#142921]">{item.title}</div>
-                <p className="text-xs text-[#4D665C] mt-0.5 leading-relaxed">{item.detail}</p>
+                <div className="font-semibold text-base sm:text-sm text-[#142921]">{item.title}</div>
+                <p className="text-sm sm:text-xs text-[#4D665C] mt-0.5 leading-relaxed">{item.detail}</p>
               </div>
             </button>
           );
         })}
       </div>
-      <div className="text-xs font-medium text-[#0F6B4A] tabular-nums">
+      <div className="text-sm sm:text-xs font-medium text-[#0F6B4A] tabular-nums">
         Tercentang: {doneSteps.length} dari {WUDU_STEPS.length} langkah
       </div>
     </div>
@@ -543,10 +543,10 @@ function LambangMuhammadiyahLab() {
   return (
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6 space-y-5">
       <div>
-        <h4 className="font-display font-semibold text-lg text-[#142921]">
+        <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
           Penjelajah Lambang Muhammadiyah
         </h4>
-        <p className="text-sm text-[#4D665C]">
+        <p className="text-base sm:text-sm text-[#4D665C]">
           Pilih bagian lambang untuk mengetahui maknanya.
         </p>
       </div>
@@ -615,7 +615,7 @@ function LambangMuhammadiyahLab() {
                 key={part.id}
                 type="button"
                 onClick={() => setSelectedId(part.id)}
-                className={`min-h-[40px] px-3 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
+                className={`min-h-[42px] px-3.5 rounded-xl text-sm sm:text-xs font-semibold border transition-colors cursor-pointer ${
                   selectedId === part.id
                     ? 'bg-[#0F6B4A] text-white border-[#0F6B4A]'
                     : 'bg-white text-[#142921] border-[#DCE6E0] hover:border-[#0F6B4A]'
@@ -627,10 +627,10 @@ function LambangMuhammadiyahLab() {
           </div>
 
           <div className="rounded-xl bg-white border border-[#DCE6E0] p-4">
-            <h5 className="font-display font-semibold text-base text-[#0F6B4A]">
+            <h5 className="font-display font-semibold text-lg sm:text-base text-[#0F6B4A]">
               {current.label}
             </h5>
-            <p className="text-sm text-[#142921] mt-1.5 leading-relaxed">{current.description}</p>
+            <p className="text-base sm:text-sm text-[#142921] mt-1.5 leading-relaxed">{current.description}</p>
           </div>
         </div>
       </div>
@@ -656,10 +656,10 @@ function PancasilaSymbolsLab() {
   return (
     <div className="rounded-2xl bg-[#F6F9F7] border border-[#DCE6E0] p-5 sm:p-6 space-y-4">
       <div>
-        <h4 className="font-display font-semibold text-lg text-[#142921]">
+        <h4 className="font-display font-semibold text-xl sm:text-lg text-[#142921]">
           Kartu Sila Pancasila
         </h4>
-        <p className="text-sm text-[#4D665C]">Ketuk nomor sila untuk melihat simbol dan contoh sikapnya.</p>
+        <p className="text-base sm:text-sm text-[#4D665C]">Ketuk nomor sila untuk melihat simbol dan contoh sikapnya.</p>
       </div>
 
       <div className="grid grid-cols-5 gap-2">
@@ -668,7 +668,7 @@ function PancasilaSymbolsLab() {
             key={s.num}
             type="button"
             onClick={() => setActiveNum(s.num)}
-            className={`min-h-[48px] rounded-xl font-display font-bold text-base border transition-colors cursor-pointer tabular-nums ${
+            className={`min-h-[48px] rounded-xl font-display font-bold text-lg sm:text-base border transition-colors cursor-pointer tabular-nums ${
               activeNum === s.num
                 ? 'bg-[#B9382C] text-white border-[#B9382C]'
                 : 'bg-white text-[#142921] border-[#DCE6E0] hover:border-[#B9382C]'
@@ -680,14 +680,14 @@ function PancasilaSymbolsLab() {
       </div>
 
       <div className="rounded-xl bg-white border border-[#DCE6E0] p-4 space-y-2">
-        <div className="flex items-center gap-2 text-xs font-semibold text-[#9B2C22]">
+        <div className="flex items-center gap-2 text-sm sm:text-xs font-semibold text-[#9B2C22]">
           <Star className="w-3.5 h-3.5 fill-current" />
           <span>Sila ke-{active.num} · Simbol: {active.symbol}</span>
         </div>
         <h5 className="font-display font-bold text-lg text-[#142921] leading-snug">
           {active.bunyi}
         </h5>
-        <p className="text-sm text-[#4D665C] pt-1">
+        <p className="text-base sm:text-sm text-[#4D665C] pt-1">
           Contoh di rumah & sekolah: <strong className="text-[#142921] font-medium">{active.contoh}</strong>
         </p>
       </div>
@@ -729,17 +729,17 @@ export function MultiplicationTableLab() {
               key={factor}
               type="button"
               onClick={() => speakText(`${selectedTable} kali ${factor} sama dengan ${result}`, 'id-ID')}
-              className="rounded-xl bg-white border border-[#DCE6E0] hover:border-[#0F6B4A] hover:bg-[#E6F2EC]/50 p-3 text-center transition-colors cursor-pointer min-h-[56px] tabular-nums"
+              className="rounded-xl bg-white border border-[#DCE6E0] hover:border-[#0F6B4A] hover:bg-[#E6F2EC]/50 p-3 text-center transition-colors cursor-pointer min-h-[60px] tabular-nums"
             >
-              <div className="text-xs text-[#4D665C]">
+              <div className="text-sm sm:text-xs text-[#4D665C]">
                 {selectedTable} × {factor}
               </div>
-              <div className="font-display font-bold text-xl text-[#0F6B4A] mt-0.5">{result}</div>
+              <div className="font-display font-bold text-2xl sm:text-xl text-[#0F6B4A] mt-0.5">{result}</div>
             </button>
           );
         })}
       </div>
-      <p className="text-xs text-[#4D665C]">
+      <p className="text-sm sm:text-xs text-[#4D665C]">
         Ketuk kotak mana saja untuk mendengarkan bacaan perkaliannya.
       </p>
     </div>

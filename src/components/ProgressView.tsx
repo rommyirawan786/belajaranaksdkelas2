@@ -51,11 +51,11 @@ export function ProgressView({
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           {!editing ? (
             <div>
-              <div className="text-xs font-medium text-[#0F6B4A]">Rapor Belajar Siswa</div>
-              <h1 className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#142921]">
+              <div className="text-sm sm:text-xs font-medium text-[#0F6B4A]">Rapor Belajar Siswa</div>
+              <h1 className="mt-1 font-display font-bold text-[28px] sm:text-3xl text-[#142921]">
                 {progress.studentName}
               </h1>
-              <p className="text-sm text-[#4D665C] mt-0.5">{progress.studentClass}</p>
+              <p className="text-base sm:text-sm text-[#4D665C] mt-0.5">{progress.studentClass}</p>
             </div>
           ) : (
             <form onSubmit={handleSaveProfile} className="flex flex-col sm:flex-row gap-3 w-full max-w-xl">
@@ -64,18 +64,18 @@ export function ProgressView({
                 value={draftName}
                 onChange={(e) => setDraftName(e.target.value)}
                 placeholder="Nama siswa"
-                className="flex-1 min-h-[44px] px-3.5 rounded-xl border border-[#DCE6E0] text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A]"
+                className="flex-1 min-h-[46px] px-3.5 rounded-xl border border-[#DCE6E0] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A]"
               />
               <input
                 type="text"
                 value={draftClass}
                 onChange={(e) => setDraftClass(e.target.value)}
                 placeholder="Kelas"
-                className="flex-1 min-h-[44px] px-3.5 rounded-xl border border-[#DCE6E0] text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A]"
+                className="flex-1 min-h-[46px] px-3.5 rounded-xl border border-[#DCE6E0] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A]"
               />
               <button
                 type="submit"
-                className="min-h-[44px] px-5 rounded-xl bg-[#0F6B4A] text-white text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
+                className="min-h-[46px] px-5 rounded-xl bg-[#0F6B4A] text-white text-base sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
               >
                 <Check className="w-4 h-4" />
                 <span>Simpan</span>
@@ -91,7 +91,7 @@ export function ProgressView({
                 setDraftClass(progress.studentClass);
                 setEditing(true);
               }}
-              className="min-h-[44px] px-4 rounded-xl bg-[#F6F9F7] border border-[#DCE6E0] hover:border-[#0F6B4A] text-sm font-medium text-[#142921] inline-flex items-center justify-center gap-2 cursor-pointer shrink-0"
+              className="min-h-[46px] px-4 rounded-xl bg-[#F6F9F7] border border-[#DCE6E0] hover:border-[#0F6B4A] text-base sm:text-sm font-medium text-[#142921] inline-flex items-center justify-center gap-2 cursor-pointer shrink-0"
             >
               <Edit3 className="w-4 h-4 text-[#0F6B4A]" />
               <span>Ubah Nama</span>
@@ -101,25 +101,25 @@ export function ProgressView({
 
         <div className="mt-6 pt-6 border-t border-[#EDF2EF] grid grid-cols-2 sm:grid-cols-4 gap-5 tabular-nums">
           <div>
-            <div className="text-xs text-[#4D665C]">Kemajuan Total</div>
-            <div className="mt-1 font-display font-bold text-2xl text-[#0F6B4A]">{overallPct}%</div>
+            <div className="text-sm sm:text-xs text-[#4D665C]">Kemajuan Total</div>
+            <div className="mt-1 font-display font-bold text-3xl sm:text-2xl text-[#0F6B4A]">{overallPct}%</div>
           </div>
           <div>
-            <div className="text-xs text-[#4D665C]">Bintang</div>
-            <div className="mt-1 font-display font-bold text-2xl text-[#8F5E04] flex items-center gap-1">
+            <div className="text-sm sm:text-xs text-[#4D665C]">Bintang</div>
+            <div className="mt-1 font-display font-bold text-3xl sm:text-2xl text-[#8F5E04] flex items-center gap-1">
               <Star className="w-5 h-5 fill-[#D99B16] text-[#D99B16]" />
               <span>{progress.totalStars}</span>
             </div>
           </div>
           <div>
-            <div className="text-xs text-[#4D665C]">Hafalan</div>
-            <div className="mt-1 font-display font-bold text-2xl text-[#142921]">
+            <div className="text-sm sm:text-xs text-[#4D665C]">Hafalan</div>
+            <div className="mt-1 font-display font-bold text-3xl sm:text-2xl text-[#142921]">
               {progress.memorizedItems.length} / {HAFALAN_ITEMS.length}
             </div>
           </div>
           <div>
-            <div className="text-xs text-[#4D665C]">Hari Berturut-turut</div>
-            <div className="mt-1 font-display font-bold text-2xl text-[#142921]">
+            <div className="text-sm sm:text-xs text-[#4D665C]">Hari Berturut-turut</div>
+            <div className="mt-1 font-display font-bold text-3xl sm:text-2xl text-[#142921]">
               {progress.streakDays} hari
             </div>
           </div>
@@ -151,14 +151,14 @@ export function ProgressView({
                   <Award className="w-6 h-6" />
                 </span>
                 <div>
-                  <div className="font-display font-bold text-base text-[#142921]">
+                  <div className="font-display font-bold text-lg sm:text-base text-[#142921]">
                     {badge.title}
                   </div>
-                  <p className="text-xs text-[#4D665C] mt-0.5 leading-relaxed">
+                  <p className="text-sm sm:text-xs text-[#4D665C] mt-0.5 leading-relaxed">
                     {badge.description}
                   </p>
                   <div
-                    className={`text-xs font-semibold mt-2 ${
+                    className={`text-sm sm:text-xs font-semibold mt-2 ${
                       unlocked ? 'text-[#8F5E04]' : 'text-[#6A7F76]'
                     }`}
                   >
@@ -198,9 +198,9 @@ export function ProgressView({
                   <SubjectIcon iconKey={subj.iconKey} className="w-4 h-4" />
                 </span>
                 <div className="flex-1 min-w-0">
-                  <div className="flex items-center justify-between gap-2 text-sm">
+                  <div className="flex items-center justify-between gap-2 text-base sm:text-sm">
                     <span className="font-semibold text-[#142921] truncate">{subj.name}</span>
-                    <span className="text-xs text-[#4D665C] tabular-nums shrink-0">
+                    <span className="text-sm sm:text-xs text-[#4D665C] tabular-nums shrink-0">
                       {done}/{total} materi
                       {score !== undefined ? ` · Kuis ${score}` : ''}
                     </span>
@@ -223,7 +223,7 @@ export function ProgressView({
         <button
           type="button"
           onClick={() => setConfirmResetOpen(true)}
-          className="min-h-[44px] px-4 rounded-xl bg-white border border-[#DCE6E0] hover:border-[#B9382C] text-sm font-medium text-[#7D2118] inline-flex items-center gap-2 cursor-pointer"
+          className="min-h-[46px] px-4 rounded-xl bg-white border border-[#DCE6E0] hover:border-[#B9382C] text-base sm:text-sm font-medium text-[#7D2118] inline-flex items-center gap-2 cursor-pointer"
         >
           <RotateCcw className="w-4 h-4" />
           <span>Ulangi Semua Progres</span>
@@ -241,14 +241,14 @@ export function ProgressView({
             <h3 id="reset-dialog-title" className="font-display font-bold text-xl text-[#142921]">
               Ulangi Progres Belajar?
             </h3>
-            <p className="text-sm text-[#4D665C] leading-relaxed">
+            <p className="text-base sm:text-sm text-[#4D665C] leading-relaxed">
               Semua materi selesai, nilai kuis, hafalan, dan bintang akan dikembalikan ke awal.
             </p>
             <div className="flex items-center justify-end gap-2 pt-2">
               <button
                 type="button"
                 onClick={() => setConfirmResetOpen(false)}
-                className="min-h-[44px] px-4 rounded-xl bg-[#F6F9F7] border border-[#DCE6E0] text-sm font-medium text-[#142921] cursor-pointer"
+                className="min-h-[46px] px-4 rounded-xl bg-[#F6F9F7] border border-[#DCE6E0] text-base sm:text-sm font-medium text-[#142921] cursor-pointer"
               >
                 Batal
               </button>
@@ -258,7 +258,7 @@ export function ProgressView({
                   onResetProgress();
                   setConfirmResetOpen(false);
                 }}
-                className="min-h-[44px] px-4 rounded-xl bg-[#B9382C] hover:bg-[#9B2C22] text-sm font-semibold text-white cursor-pointer"
+                className="min-h-[46px] px-4 rounded-xl bg-[#B9382C] hover:bg-[#9B2C22] text-base sm:text-sm font-semibold text-white cursor-pointer"
               >
                 Ya, Ulangi
               </button>

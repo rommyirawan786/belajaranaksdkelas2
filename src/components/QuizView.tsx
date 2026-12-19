@@ -113,8 +113,8 @@ export function QuizView({
             <ArrowLeft className="w-5 h-5" />
           </button>
           <div>
-            <div className="text-xs font-medium text-[#0F6B4A]">Latihan Soal Interaktif</div>
-            <h1 className="font-display font-bold text-xl sm:text-2xl text-[#142921]">
+            <div className="text-sm sm:text-xs font-medium text-[#0F6B4A]">Latihan Soal Interaktif</div>
+            <h1 className="font-display font-bold text-2xl text-[#142921]">
               {quizTitle}
             </h1>
           </div>
@@ -124,7 +124,7 @@ export function QuizView({
           value={quizTarget}
           onChange={(e) => switchTarget(e.target.value)}
           aria-label="Pilih mata pelajaran kuis"
-          className="min-h-[44px] px-3.5 rounded-xl bg-white border border-[#DCE6E0] text-sm font-medium text-[#142921] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A] cursor-pointer"
+          className="min-h-[46px] px-3.5 rounded-xl bg-white border border-[#DCE6E0] text-base sm:text-sm font-medium text-[#142921] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A] cursor-pointer"
         >
           <option value="campuran">Kuis Campuran (8 Soal)</option>
           {ALL_SUBJECTS.map((s) => (
@@ -139,7 +139,7 @@ export function QuizView({
         <div className="rounded-3xl bg-white border border-[#DCE6E0] p-5 sm:p-8 space-y-6">
           {/* Progress bar */}
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-xs font-medium text-[#4D665C] tabular-nums">
+            <div className="flex items-center justify-between text-sm sm:text-xs font-medium text-[#4D665C] tabular-nums">
               <span>
                 Soal {currentIdx + 1} dari {questions.length} · {current.subjectName}
               </span>
@@ -155,7 +155,7 @@ export function QuizView({
 
           {/* Question */}
           <div className="space-y-3">
-            <h2 className="font-display font-bold text-xl sm:text-2xl text-[#142921] leading-snug">
+            <h2 className="font-display font-bold text-[22px] sm:text-2xl text-[#142921] leading-snug">
               {current.question}
             </h2>
             {current.arabicPrompt && (
@@ -196,10 +196,10 @@ export function QuizView({
                   }`}
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
-                    <span className="w-8 h-8 rounded-lg bg-white/90 border border-current/15 font-display font-bold text-sm flex items-center justify-center shrink-0">
+                    <span className="w-8 h-8 rounded-lg bg-white/90 border border-current/15 font-display font-bold text-base sm:text-sm flex items-center justify-center shrink-0">
                       {letter}
                     </span>
-                    <span className="text-sm sm:text-base font-medium leading-snug">{option}</span>
+                    <span className="text-base font-medium leading-snug">{option}</span>
                   </div>
                   {answered && isCorrect && (
                     <span className="inline-flex items-center gap-1 text-xs font-semibold shrink-0">
@@ -227,17 +227,17 @@ export function QuizView({
                   : 'bg-[#FCF4DF] border-[#E7C97B]'
               }`}
             >
-              <div className="font-display font-bold text-base text-[#142921]">
+              <div className="font-display font-bold text-lg sm:text-base text-[#142921]">
                 {selectedOption === current.correctIndex
                   ? 'Hebat! Jawabanmu Benar'
                   : 'Tetap Semangat! Ini Penjelasannya'}
               </div>
-              <p className="text-sm text-[#142921]/90 leading-relaxed">{current.explanation}</p>
+              <p className="text-base sm:text-sm text-[#142921]/90 leading-relaxed">{current.explanation}</p>
               <div className="pt-3 flex justify-end">
                 <button
                   type="button"
                   onClick={handleNext}
-                  className="min-h-[46px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] text-white text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
+                  className="min-h-[48px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] text-white text-base sm:text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
                 >
                   <span>{currentIdx + 1 < questions.length ? 'Soal Berikutnya' : 'Lihat Hasil'}</span>
                   <ArrowRight className="w-4 h-4" />
@@ -254,11 +254,11 @@ export function QuizView({
           </div>
 
           <div>
-            <div className="text-sm font-medium text-[#0F6B4A]">Kuis Selesai!</div>
+            <div className="text-base sm:text-sm font-medium text-[#0F6B4A]">Kuis Selesai!</div>
             <h2 className="mt-1 font-display font-bold text-3xl sm:text-4xl text-[#142921] tabular-nums">
               Nilai {finalScore} / 100
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-[#4D665C] tabular-nums">
+            <p className="mt-2 text-base text-[#4D665C] tabular-nums">
               Kamu menjawab benar {correctCount} dari {questions.length} soal.
             </p>
           </div>
@@ -276,7 +276,7 @@ export function QuizView({
             ))}
           </div>
 
-          <p className="text-sm font-medium text-[#142921] max-w-md mx-auto">
+          <p className="text-base sm:text-sm font-medium text-[#142921] max-w-md mx-auto">
             {finalScore >= 80
               ? 'MasyaAllah, luar biasa! Pertahankan semangat belajarmu ya.'
               : finalScore >= 60
@@ -288,7 +288,7 @@ export function QuizView({
             <button
               type="button"
               onClick={handleRetry}
-              className="w-full sm:w-auto min-h-[48px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full sm:w-auto min-h-[48px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] text-white text-base sm:text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
             >
               <RotateCcw className="w-4 h-4" />
               <span>Ulangi Kuis</span>
@@ -296,7 +296,7 @@ export function QuizView({
             <button
               type="button"
               onClick={onBackHome}
-              className="w-full sm:w-auto min-h-[48px] px-6 rounded-xl bg-white hover:bg-[#F6F9F7] border border-[#DCE6E0] text-[#142921] text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full sm:w-auto min-h-[48px] px-6 rounded-xl bg-white hover:bg-[#F6F9F7] border border-[#DCE6E0] text-[#142921] text-base sm:text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Kembali ke Beranda</span>
             </button>

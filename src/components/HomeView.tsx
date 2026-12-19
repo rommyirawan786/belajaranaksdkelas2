@@ -50,13 +50,13 @@ export function HomeView({
       <section className="relative overflow-hidden rounded-3xl bg-[#E8F3EE] border border-[#DCE6E0]">
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[260px] md:min-h-[320px]">
           <div className="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-center relative z-10">
-            <p className="text-xs sm:text-sm font-semibold text-[#0F6B4A]">
+            <p className="text-sm sm:text-base font-semibold text-[#0F6B4A]">
               Assalamu’alaikum, {progress.studentName} · {progress.studentClass}
             </p>
-            <h1 className="mt-2 font-display font-bold text-3xl sm:text-4xl lg:text-[42px] leading-[1.12] tracking-tight text-[#142921]">
+            <h1 className="mt-2 font-display font-bold text-[34px] sm:text-4xl lg:text-[42px] leading-[1.12] tracking-tight text-[#142921]">
               Belajar Seru Setiap Hari di Kelas 2
             </h1>
-            <p className="mt-3 text-sm sm:text-base text-[#4D665C] max-w-lg leading-relaxed">
+            <p className="mt-3 text-base text-[#4D665C] max-w-lg leading-relaxed">
               Semua pelajaran SD Muhammadiyah lengkap dengan materi bergambar, suara bacaan, hafalan doa, dan kuis interaktif.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -67,7 +67,7 @@ export function HomeView({
                     ? onOpenSubject(lastVisitedSubject.id, lastVisitedLesson.id)
                     : onOpenSubject('al-islam')
                 }
-                className="min-h-[48px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] active:scale-[0.98] text-white text-sm font-semibold inline-flex items-center gap-2 transition-all cursor-pointer"
+                className="min-h-[48px] px-6 rounded-xl bg-[#0F6B4A] hover:bg-[#0B5238] active:scale-[0.98] text-white text-base sm:text-sm font-semibold inline-flex items-center gap-2 transition-all cursor-pointer"
               >
                 <BookOpen className="w-4 h-4 shrink-0" />
                 <span>{lastVisitedLesson ? 'Lanjutkan Belajar' : 'Mulai Belajar'}</span>
@@ -75,7 +75,7 @@ export function HomeView({
               <button
                 type="button"
                 onClick={() => onStartQuiz('campuran')}
-                className="min-h-[48px] px-5 rounded-xl bg-white hover:bg-[#F6F9F7] border border-[#DCE6E0] text-[#142921] text-sm font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer"
+                className="min-h-[48px] px-5 rounded-xl bg-white hover:bg-[#F6F9F7] border border-[#DCE6E0] text-[#142921] text-base sm:text-sm font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer"
               >
                 <PlayCircle className="w-4 h-4 text-[#0F6B4A] shrink-0" />
                 <span>Kuis Harian</span>
@@ -111,31 +111,31 @@ export function HomeView({
         className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 px-1 sm:px-2 py-2 border-b border-[#DCE6E0] pb-6"
       >
         <div>
-          <div className="text-xs font-medium text-[#4D665C]">Materi Selesai</div>
-          <div className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#142921] tabular-nums">
+          <div className="text-sm sm:text-xs font-medium text-[#4D665C]">Materi Selesai</div>
+          <div className="mt-1 font-display font-bold text-3xl text-[#142921] tabular-nums">
             {progress.completedLessons.length}
-            <span className="text-base font-medium text-[#4D665C]"> / {totalLessons}</span>
+            <span className="text-lg sm:text-base font-medium text-[#4D665C]"> / {totalLessons}</span>
           </div>
         </div>
         <div>
-          <div className="text-xs font-medium text-[#4D665C]">Bintang Terkumpul</div>
-          <div className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#8F5E04] tabular-nums">
+          <div className="text-sm sm:text-xs font-medium text-[#4D665C]">Bintang Terkumpul</div>
+          <div className="mt-1 font-display font-bold text-3xl text-[#8F5E04] tabular-nums">
             {progress.totalStars}
           </div>
         </div>
         <div>
-          <div className="text-xs font-medium text-[#4D665C]">Hafalan Kuasai</div>
-          <div className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#0F6B4A] tabular-nums">
+          <div className="text-sm sm:text-xs font-medium text-[#4D665C]">Hafalan Kuasai</div>
+          <div className="mt-1 font-display font-bold text-3xl text-[#0F6B4A] tabular-nums">
             {progress.memorizedItems.length}
-            <span className="text-base font-medium text-[#4D665C]"> bacaan</span>
+            <span className="text-lg sm:text-base font-medium text-[#4D665C]"> bacaan</span>
           </div>
         </div>
         <div>
-          <div className="text-xs font-medium text-[#4D665C]">Rata-rata Kuis</div>
-          <div className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#142921] tabular-nums">
+          <div className="text-sm sm:text-xs font-medium text-[#4D665C]">Rata-rata Kuis</div>
+          <div className="mt-1 font-display font-bold text-3xl text-[#142921] tabular-nums">
             {quizScores.length > 0 ? `${avgQuizScore}` : '—'}
             {quizScores.length > 0 && (
-              <span className="text-base font-medium text-[#4D665C]"> / 100</span>
+              <span className="text-lg sm:text-base font-medium text-[#4D665C]"> / 100</span>
             )}
           </div>
         </div>
@@ -150,10 +150,10 @@ export function HomeView({
             className="text-left rounded-2xl bg-white border border-[#DCE6E0] hover:border-[#0F6B4A] p-5 flex items-center justify-between gap-4 transition-colors cursor-pointer"
           >
             <div className="min-w-0">
-              <div className="text-xs font-medium text-[#0F6B4A]">
+              <div className="text-sm sm:text-xs font-medium text-[#0F6B4A]">
                 Terakhir Dipelajari · {lastVisitedSubject.shortName}
               </div>
-              <div className="mt-1 font-display font-semibold text-base sm:text-lg text-[#142921] truncate">
+              <div className="mt-1 font-display font-semibold text-lg text-[#142921] truncate">
                 {lastVisitedLesson.title}
               </div>
             </div>
@@ -168,10 +168,10 @@ export function HomeView({
             className="text-left rounded-2xl bg-white border border-[#DCE6E0] hover:border-[#D99B16] p-5 flex items-center justify-between gap-4 transition-colors cursor-pointer"
           >
             <div className="min-w-0">
-              <div className="text-xs font-medium text-[#8F5E04]">
+              <div className="text-sm sm:text-xs font-medium text-[#8F5E04]">
                 Pembiasaan Pagi · Juz Amma & Doa
               </div>
-              <div className="mt-1 font-display font-semibold text-base sm:text-lg text-[#142921] truncate">
+              <div className="mt-1 font-display font-semibold text-lg text-[#142921] truncate">
                 QS. Al-Ikhlas, Al-Falaq, An-Nas & Janji Pelajar
               </div>
             </div>
@@ -186,10 +186,10 @@ export function HomeView({
       <section className="space-y-5">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl text-[#142921]">
+            <h2 className="font-display font-bold text-[26px] sm:text-3xl text-[#142921]">
               Pilih Mata Pelajaran
             </h2>
-            <p className="text-sm text-[#4D665C] mt-1">
+            <p className="text-base sm:text-sm text-[#4D665C] mt-1">
               Lengkap 10 pelajaran Kurikulum SD Muhammadiyah Kelas 2.
             </p>
           </div>
@@ -209,7 +209,7 @@ export function HomeView({
                   role="tab"
                   aria-selected={active}
                   onClick={() => setFilter(tab.id)}
-                  className={`min-h-[38px] px-3.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                  className={`min-h-[42px] px-3.5 rounded-lg text-sm font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                     active
                       ? 'bg-white text-[#0F6B4A] shadow-sm'
                       : 'text-[#4D665C] hover:text-[#142921]'
@@ -266,22 +266,22 @@ export function HomeView({
                 </div>
 
                 <div className="p-4 sm:p-5 flex-1 flex flex-col">
-                  <div className="text-xs text-[#4D665C] font-medium">
+                  <div className="text-sm sm:text-xs text-[#4D665C] font-medium">
                     {subject.categoryLabel} · {total} materi
                     {bestScore !== undefined ? ` · Kuis ${bestScore}` : ''}
                   </div>
-                  <h3 className="mt-1.5 font-display font-bold text-lg text-[#142921] group-hover:text-[#0F6B4A] transition-colors">
+                  <h3 className="mt-1.5 font-display font-bold text-xl sm:text-lg text-[#142921] group-hover:text-[#0F6B4A] transition-colors">
                     {subject.name}
                   </h3>
-                  <p className="mt-1 text-sm text-[#4D665C] leading-relaxed line-clamp-2 flex-1">
+                  <p className="mt-1 text-base sm:text-sm text-[#4D665C] leading-relaxed line-clamp-2 flex-1">
                     {subject.description}
                   </p>
 
                   <div className="mt-4 pt-3 border-t border-[#EDF2EF] space-y-1.5">
-                    <div className="flex items-center justify-between text-xs font-medium tabular-nums">
+                    <div className="flex items-center justify-between text-sm sm:text-xs font-medium tabular-nums">
                       <span className="text-[#4D665C] flex items-center gap-1">
                         {doneCount === total && total > 0 && (
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#0F6B4A]" />
+                          <CheckCircle2 className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-[#0F6B4A]" />
                         )}
                         {doneCount} / {total} selesai
                       </span>

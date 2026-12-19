@@ -123,7 +123,7 @@ export default function App() {
         onStartQuickQuiz={() => handleStartQuiz('campuran')}
       />
 
-      <main className="flex-1 w-full max-w-7xl mx-auto px-4 md:px-6 lg:px-8 pt-5 sm:pt-7 pb-24 md:pb-12">
+      <main className="flex-1 w-full max-w-7xl mx-auto px-4 md:px-6 lg:px-8 pt-5 sm:pt-7 pb-26 md:pb-12">
         {view === 'home' && (
           <HomeView
             progress={progress}

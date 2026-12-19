@@ -1,7 +1,7 @@
 import { CORE_SUBJECTS } from './curriculumCore';
 import { EXTRA_SUBJECTS } from './curriculumExtra';
 import type { HafalanItem, Subject } from '../types';
-import heroImg from '../assets/images/hero_belajar_muhammadiyah_1797640296113.jpg';
+import heroImg from '../assets/images/hero_belajar_muhammadiyah_longpants_1797671562905.jpg';
 import islamiImg from '../assets/images/subj_islami_kemuh_1797640297321.jpg';
 import mathImg from '../assets/images/subj_matematika_sains_1797640298443.jpg';
 import langImg from '../assets/images/subj_bahasa_dunia_1797640298885.jpg';

@@ -29,7 +29,7 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
             className="flex items-center gap-2.5 text-[#142921] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A] rounded-lg min-h-[44px]"
           >
             <BrandEmblem className="w-7 h-7 shrink-0" />
-            <span className="font-display font-bold text-lg tracking-tight whitespace-nowrap shrink-0">
+            <span className="font-display font-bold text-xl md:text-lg tracking-tight whitespace-nowrap shrink-0">
               CeriaMu Kelas 2
             </span>
           </button>
@@ -76,10 +76,10 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
             <button
               type="button"
               onClick={() => onNavigate('progress')}
-              className="md:hidden inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm font-semibold text-[#142921] tabular-nums whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A] rounded-lg"
+              className="md:hidden inline-flex items-center gap-1.5 min-h-[44px] px-2 text-base font-semibold text-[#142921] tabular-nums whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B4A] rounded-lg"
               aria-label={`${totalStars} bintang terkumpul`}
             >
-              <Star className="w-4 h-4 fill-[#D99B16] text-[#D99B16]" />
+              <Star className="w-4.5 h-4.5 fill-[#D99B16] text-[#D99B16]" />
               <span>{totalStars}</span>
             </button>
           </div>
@@ -91,7 +91,7 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
         className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#DCE6E0] pb-safe"
         aria-label="Navigasi bawah"
       >
-        <div className="grid grid-cols-5 items-center h-16 px-1">
+        <div className="grid grid-cols-5 items-center h-[68px] px-1">
           {NAV_ITEMS.slice(0, 2).map((item) => {
             const Icon = item.icon;
             const isActive = activeView === item.id;
@@ -100,12 +100,12 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`min-h-[44px] flex flex-col items-center justify-center gap-1 transition-colors ${
+                className={`min-h-[48px] flex flex-col items-center justify-center gap-1 transition-colors ${
                   isActive ? 'text-[#0F6B4A]' : 'text-[#4D665C]'
                 }`}
               >
                 <Icon className="w-5 h-5" strokeWidth={isActive ? 2.4 : 1.8} />
-                <span className="text-[11px] font-medium leading-none whitespace-nowrap">
+                <span className="text-xs font-medium leading-none whitespace-nowrap">
                   {item.label}
                 </span>
               </button>
@@ -116,13 +116,13 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
           <button
             type="button"
             onClick={onStartQuickQuiz}
-            className="min-h-[44px] flex flex-col items-center justify-center gap-1 text-[#0F6B4A]"
+            className="min-h-[48px] flex flex-col items-center justify-center gap-1 text-[#0F6B4A]"
             aria-label="Mulai Kuis Harian"
           >
             <span className="w-9 h-9 rounded-full bg-[#0F6B4A] text-white flex items-center justify-center active:scale-95 transition-transform">
               <PlayCircle className="w-5 h-5" strokeWidth={2.2} />
             </span>
-            <span className="text-[11px] font-semibold leading-none whitespace-nowrap">Kuis</span>
+            <span className="text-xs font-semibold leading-none whitespace-nowrap">Kuis</span>
           </button>
 
           {NAV_ITEMS.slice(2).map((item) => {
@@ -133,12 +133,12 @@ export function Header({ activeView, totalStars, onNavigate, onStartQuickQuiz }:
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`min-h-[44px] flex flex-col items-center justify-center gap-1 transition-colors ${
+                className={`min-h-[48px] flex flex-col items-center justify-center gap-1 transition-colors ${
                   isActive ? 'text-[#0F6B4A]' : 'text-[#4D665C]'
                 }`}
               >
                 <Icon className="w-5 h-5" strokeWidth={isActive ? 2.4 : 1.8} />
-                <span className="text-[11px] font-medium leading-none whitespace-nowrap">
+                <span className="text-xs font-medium leading-none whitespace-nowrap">
                   {item.label}
                 </span>
               </button>
