@@ -1,6 +1,11 @@
 import { CORE_SUBJECTS } from './curriculumCore';
 import { EXTRA_SUBJECTS } from './curriculumExtra';
 import type { HafalanItem, Subject } from '../types';
+import heroImg from '../assets/images/hero_belajar_muhammadiyah_1797640296113.jpg';
+import islamiImg from '../assets/images/subj_islami_kemuh_1797640297321.jpg';
+import mathImg from '../assets/images/subj_matematika_sains_1797640298443.jpg';
+import langImg from '../assets/images/subj_bahasa_dunia_1797640298885.jpg';
+import artsImg from '../assets/images/subj_seni_pjok_1797640298578.jpg';
 
 export const ALL_SUBJECTS: Subject[] = [...CORE_SUBJECTS, ...EXTRA_SUBJECTS];
 
@@ -237,10 +242,10 @@ export const ACHIEVEMENT_BADGES: BadgeDef[] = [
 ];
 
 export const SUBJECT_COVER_IMAGES: Record<Subject['coverGroup'], string> = {
-  islami: '/src/assets/images/subj_islami_kemuh_1797640297321.jpg',
-  math: '/src/assets/images/subj_matematika_sains_1797640298443.jpg',
-  lang: '/src/assets/images/subj_bahasa_dunia_1797640298885.jpg',
-  arts: '/src/assets/images/subj_seni_pjok_1797640298578.jpg',
+  islami: islamiImg,
+  math: mathImg,
+  lang: langImg,
+  arts: artsImg,
 };
 
-export const HERO_IMAGE = '/src/assets/images/hero_belajar_muhammadiyah_1797640296113.jpg';
+export const HERO_IMAGE = heroImg;
