@@ -1,0 +1,6 @@
+{
+  "name": "CeriaMu Kelas 2",
+  "description": "Aplikasi belajar lengkap untuk siswa SD Muhammadiyah kelas 2 mencakup seluruh mata pelajaran, latihan soal, hafalan doa dan surah pendek, serta media interaktif yang ramah HP dan tablet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
